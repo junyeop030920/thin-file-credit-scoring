@@ -1,0 +1,23 @@
+# 원본 데이터: Kaggle 대회 규칙상 재배포 금지 + 용량이 큼 (약 2.7GB)
+data/raw/
+data/processed/
+*.zip
+*.parquet
+
+# 고객 단위 결과 (원본 데이터의 행이 들어 있음)
+reports/reason_codes.csv
+reports/week5_reason_codes.csv
+
+# 공개용 정리 전 백업
+_backup_before_cleanup/
+
+# 파이썬/주피터 부산물
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+
+# Kaggle API 토큰은 절대 올리지 않는다
+kaggle.json
+access_token
+.env
