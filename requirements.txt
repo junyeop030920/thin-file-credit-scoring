@@ -1,0 +1,9 @@
+# 2026-12 Google Colab 에서 동작 확인한 버전
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+lightgbm>=4.3
+shap>=0.45
+matplotlib>=3.8
+jupyter
+kaggle
